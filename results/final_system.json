@@ -1,0 +1,86 @@
+{
+  "tau_encoder": 0.81,
+  "temperature": 0.8845482586793278,
+  "splits": {
+    "test": {
+      "n": 707,
+      "coverage": 0.958981612446959,
+      "selective_accuracy": 0.967551622418879,
+      "overall_accuracy_defer_counts_wrong": 0.9278642149929278,
+      "per_class_recall": {
+        "NORMAL": 1.0,
+        "DISK_FULL": 0.8647058823529412,
+        "MACHINE_DOWN": 0.9382716049382716,
+        "NETWORK_DISCONNECTION": 0.8971428571428571
+      },
+      "false_alarm_rate_on_normal": 0.0,
+      "observable_fault_recall": 0.8994082840236687,
+      "unobservable_fault_recall": 0.0,
+      "wrong_answers": 22,
+      "deferred": 29,
+      "unobservable_said_normal": 1.0,
+      "unobservable_n": 93,
+      "macro_recall": 0.9250300861085176,
+      "gemini_tokens_per_100_jobs": 478.37500000000006,
+      "stages": {
+        "1 rules": 315,
+        "2 encoder": 453,
+        "5 unsure": 29,
+        "4 Gemini decides (agreed)": 3
+      }
+    },
+    "test_wording": {
+      "n": 346,
+      "coverage": 0.9479768786127167,
+      "selective_accuracy": 0.9603658536585366,
+      "overall_accuracy_defer_counts_wrong": 0.9104046242774566,
+      "per_class_recall": {
+        "NORMAL": 1.0,
+        "DISK_FULL": 0.8,
+        "MACHINE_DOWN": 0.872093023255814,
+        "NETWORK_DISCONNECTION": 0.95
+      },
+      "false_alarm_rate_on_normal": 0.0,
+      "observable_fault_recall": 0.8739837398373984,
+      "unobservable_fault_recall": 0.0,
+      "wrong_answers": 13,
+      "deferred": 18,
+      "unobservable_said_normal": 1.0,
+      "unobservable_n": 54,
+      "macro_recall": 0.9055232558139534,
+      "gemini_tokens_per_100_jobs": 75923.0,
+      "stages": {
+        "3 Gemini translates + classifier": 191,
+        "2 encoder": 125,
+        "4 Gemini decides (agreed)": 66,
+        "5 unsure": 18
+      }
+    },
+    "test_noisy": {
+      "n": 354,
+      "coverage": 0.9519774011299436,
+      "selective_accuracy": 0.9643916913946587,
+      "overall_accuracy_defer_counts_wrong": 0.9180790960451978,
+      "per_class_recall": {
+        "NORMAL": 1.0,
+        "DISK_FULL": 0.8470588235294118,
+        "MACHINE_DOWN": 0.9310344827586207,
+        "NETWORK_DISCONNECTION": 0.8780487804878049
+      },
+      "false_alarm_rate_on_normal": 0.0,
+      "observable_fault_recall": 0.8858267716535433,
+      "unobservable_fault_recall": 0.0,
+      "wrong_answers": 12,
+      "deferred": 17,
+      "unobservable_said_normal": 1.0,
+      "unobservable_n": 46,
+      "macro_recall": 0.9140355216939593,
+      "gemini_tokens_per_100_jobs": 494.00000000000006,
+      "stages": {
+        "2 encoder": 218,
+        "1 rules": 165,
+        "5 unsure": 17
+      }
+    }
+  }
+}

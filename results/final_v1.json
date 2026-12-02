@@ -1,0 +1,112 @@
+{
+ "config": {
+  "temperature": 0.8845482586793278,
+  "encoder_tau": 0.81,
+  "simple_tau": 0.61
+ },
+ "splits": {
+  "test": {
+   "n": 707,
+   "coverage": 0.958981612446959,
+   "selective_accuracy": 0.967551622418879,
+   "overall_accuracy_defer_counts_wrong": 0.9278642149929278,
+   "per_class_recall": {
+    "NORMAL": 1.0,
+    "DISK_FULL": 0.8647058823529412,
+    "MACHINE_DOWN": 0.9382716049382716,
+    "NETWORK_DISCONNECTION": 0.8971428571428571
+   },
+   "false_alarm_rate_on_normal": 0.0,
+   "observable_fault_recall": 0.8994082840236687,
+   "unobservable_fault_recall": 0.0,
+   "wrong_answers": 22,
+   "deferred": 29,
+   "unobservable_said_normal": 1.0,
+   "unobservable_n": 93,
+   "macro_recall": 0.9250300861085176,
+   "stages": {
+    "rules": 315,
+    "encoder": 453,
+    "unsure": 29,
+    "gemini_decides": 3
+   },
+   "gemini_input_tokens_per_100_jobs": 478.37500000000006,
+   "answers_with_evidence_line": 1.0,
+   "unsure_leads": {
+    "n": 29,
+    "true_cause_ranked_1st": 7,
+    "in_top_2": 17,
+    "deciding_check_given": 29
+   }
+  },
+  "test_wording": {
+   "n": 346,
+   "coverage": 0.9653179190751445,
+   "selective_accuracy": 0.9610778443113772,
+   "overall_accuracy_defer_counts_wrong": 0.9277456647398844,
+   "per_class_recall": {
+    "NORMAL": 1.0,
+    "DISK_FULL": 0.8625,
+    "MACHINE_DOWN": 0.872093023255814,
+    "NETWORK_DISCONNECTION": 0.9625
+   },
+   "false_alarm_rate_on_normal": 0.0,
+   "observable_fault_recall": 0.8983739837398373,
+   "unobservable_fault_recall": 0.0,
+   "wrong_answers": 13,
+   "deferred": 12,
+   "unobservable_said_normal": 1.0,
+   "unobservable_n": 54,
+   "macro_recall": 0.9242732558139535,
+   "stages": {
+    "phrasebook+classifier": 128,
+    "encoder": 125,
+    "gemini_decides": 32,
+    "phrasebook+rules": 103,
+    "unsure": 12
+   },
+   "gemini_input_tokens_per_100_jobs": 4864.75,
+   "answers_with_evidence_line": 1.0,
+   "unsure_leads": {
+    "n": 12,
+    "true_cause_ranked_1st": 6,
+    "in_top_2": 8,
+    "deciding_check_given": 12
+   }
+  },
+  "test_noisy": {
+   "n": 354,
+   "coverage": 0.9519774011299436,
+   "selective_accuracy": 0.9643916913946587,
+   "overall_accuracy_defer_counts_wrong": 0.9180790960451978,
+   "per_class_recall": {
+    "NORMAL": 1.0,
+    "DISK_FULL": 0.8470588235294118,
+    "MACHINE_DOWN": 0.9310344827586207,
+    "NETWORK_DISCONNECTION": 0.8780487804878049
+   },
+   "false_alarm_rate_on_normal": 0.0,
+   "observable_fault_recall": 0.8858267716535433,
+   "unobservable_fault_recall": 0.0,
+   "wrong_answers": 12,
+   "deferred": 17,
+   "unobservable_said_normal": 1.0,
+   "unobservable_n": 46,
+   "macro_recall": 0.9140355216939593,
+   "stages": {
+    "encoder": 218,
+    "rules": 165,
+    "unsure": 17
+   },
+   "gemini_input_tokens_per_100_jobs": 494.00000000000006,
+   "answers_with_evidence_line": 1.0,
+   "unsure_leads": {
+    "n": 17,
+    "true_cause_ranked_1st": 5,
+    "in_top_2": 13,
+    "deciding_check_given": 17
+   }
+  }
+ },
+ "phrasebook_entries": 13
+}

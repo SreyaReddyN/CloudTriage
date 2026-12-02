@@ -1,0 +1,106 @@
+[
+ {
+  "template": "java.io.IOException: No space left on device",
+  "canonical": "java.io.IOException: No space left on device"
+ },
+ {
+  "template": "org.apache.hadoop.fs.FSError: java.io.IOException: No space left on device",
+  "canonical": "org.apache.hadoop.fs.FSError: java.io.IOException: No space left on device"
+ },
+ {
+  "template": "Diagnostics report from <*>: Container killed by the ApplicationMaster. Exit code <*>",
+  "canonical": "Diagnostics report from {ID}: Container killed by the ApplicationMaster. Exit code 143"
+ },
+ {
+  "template": "java.io.IOException: Connection reset by peer (remote <*>)",
+  "canonical": "java.io.IOException: Connection reset by peer (remote {HOST})"
+ },
+ {
+  "template": "Speculative attempt <*> killed: original attempt finished first",
+  "canonical": "Speculative attempt {ID} killed: original attempt finished first"
+ },
+ {
+  "template": "Slow ReadProcessor read fields took <*>ms (threshold=<*>ms); ack: seqno: <*> status: SUCCESS",
+  "canonical": "Slow ReadProcessor read fields took 31026ms (threshold=30000ms); ack: seqno: 77 status: SUCCESS"
+ },
+ {
+  "template": "Detected pause in JVM or host machine (eg GC): pause of approximately <*>ms",
+  "canonical": "Detected pause in JVM or host machine (eg GC): pause of approximately 1504ms"
+ },
+ {
+  "template": "DiskChecker: directory /hadoop/yarn/local usage at <*>%, above warning threshold of <*>%",
+  "canonical": "DiskChecker: directory /hadoop/yarn/local usage at 91%, above warning threshold of 90%"
+ },
+ {
+  "template": "Task <*> failed: Timed out after <*> secs",
+  "canonical": "Task {ID} failed: Timed out after 600 secs"
+ },
+ {
+  "template": "java.net.ConnectException: Connection refused to <*>:<*>",
+  "canonical": "java.net.ConnectException: Connection refused to {HOST}:13562"
+ },
+ {
+  "template": "<*> transitioned from RUNNING to FAILED on <*>",
+  "canonical": "{ID} transitioned from RUNNING to FAILED on {HOST}"
+ },
+ {
+  "template": "Retrying connect to server: <*>/<*>.<*>.<*>.<*>:<*>. Already tried <*> time(s); retry policy is RetryUpToMaximumCountWithFixedSleep",
+  "canonical": "Retrying connect to server: {HOST}/10.190.173.120:8030. Already tried 0 time(s); retry policy is RetryUpToMaximumCountWithFixedSleep"
+ },
+ {
+  "template": "Deactivating Node <*>:<*> as it is now LOST",
+  "canonical": "Deactivating Node {HOST}:45454 as it is now LOST"
+ },
+ {
+  "template": "Container <*> released on a *lost* node <*>",
+  "canonical": "Container {ID} released on a *lost* node {HOST}"
+ },
+ {
+  "template": "java.net.SocketTimeoutException: <*> millis timeout while waiting for channel to be ready for read. remote=<*>:<*>",
+  "canonical": "java.net.SocketTimeoutException: 60000 millis timeout while waiting for channel to be ready for read. remote={HOST}:50010"
+ },
+ {
+  "template": "Failed to fetch map output for <*> from <*>:<*>; reporting fetch failure",
+  "canonical": "Failed to fetch map output for {ID} from {HOST}:13562; reporting fetch failure"
+ },
+ {
+  "template": "Connection refused to <*>:<*>, retrying in <*> ms",
+  "canonical": "Connection refused to {HOST}:13562, retrying in 1000 ms"
+ },
+ {
+  "template": "Node <*>:<*> lost: no heartbeat received for <*> ms",
+  "canonical": "Node {HOST}:45454 lost: no heartbeat received for 600000 ms"
+ },
+ {
+  "template": "java.net.NoRouteToHostException: No route to host from <*> to <*>:<*>",
+  "canonical": "java.net.NoRouteToHostException: No route to host from {HOST} to {HOST}:13562"
+ },
+ {
+  "template": "java.net.SocketException: Network is unreachable (connect failed) to <*>",
+  "canonical": "java.net.SocketException: Network is unreachable (connect failed) to {HOST}"
+ },
+ {
+  "template": "java.lang.NullPointerException at com.example.etl.ParseMapper.map(ParseMapper.java:<*>)",
+  "canonical": "java.lang.NullPointerException at com.example.etl.ParseMapper.map(ParseMapper.java:58)"
+ },
+ {
+  "template": "org.apache.hadoop.util.DiskChecker$DiskErrorException: Could not find any valid local directory for output/<*>/file.out",
+  "canonical": "org.apache.hadoop.util.DiskChecker$DiskErrorException: Could not find any valid local directory for output/{ID}/file.out"
+ },
+ {
+  "template": "Error while doing final merge for <*>: java.io.IOException: Spill failed",
+  "canonical": "Error while doing final merge for {ID}: java.io.IOException: Spill failed"
+ },
+ {
+  "template": "java.net.UnknownHostException: <*>: Name or service not known",
+  "canonical": "java.net.UnknownHostException: {HOST}: Name or service not known"
+ },
+ {
+  "template": "java.lang.OutOfMemoryError: Java heap space at com.example.agg.JoinReducer.reduce(JoinReducer.java:<*>)",
+  "canonical": "java.lang.OutOfMemoryError: Java heap space at com.example.agg.JoinReducer.reduce(JoinReducer.java:112)"
+ },
+ {
+  "template": "java.lang.NumberFormatException: For input string: \"N/A\" at com.example.etl.ParseMapper.map(ParseMapper.java:<*>)",
+  "canonical": "java.lang.NumberFormatException: For input string: \"N/A\" at com.example.etl.ParseMapper.map(ParseMapper.java:71)"
+ }
+]

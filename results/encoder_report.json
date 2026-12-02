@@ -1,0 +1,210 @@
+{
+  "model": "roberta-base",
+  "gpu": "Tesla T4",
+  "temperature": 0.8845482586793278,
+  "tau": 0.68,
+  "val_accuracy_argmax": 0.962536023054755,
+  "splits": {
+    "test": {
+      "encoder_ece": 0.035749134743300756,
+      "designs": {
+        "encoder_only": {
+          "n": 707,
+          "coverage": 1.0,
+          "selective_accuracy": 0.9377652050919377,
+          "overall_accuracy_defer_counts_wrong": 0.9377652050919377,
+          "per_class_recall": {
+            "NORMAL": 1.0,
+            "DISK_FULL": 0.8705882352941177,
+            "MACHINE_DOWN": 0.9753086419753086,
+            "NETWORK_DISCONNECTION": 0.8971428571428571
+          },
+          "false_alarm_rate_on_normal": 0.0,
+          "observable_fault_recall": 0.9132149901380671,
+          "unobservable_fault_recall": 0.0,
+          "wrong_answers": 44,
+          "deferred": 0,
+          "unobservable_said_normal": 1.0,
+          "unobservable_n": 93,
+          "macro_recall": 0.9357599336030709
+        },
+        "rules_encoder_abstain": {
+          "n": 707,
+          "coverage": 0.9787835926449788,
+          "selective_accuracy": 0.953757225433526,
+          "overall_accuracy_defer_counts_wrong": 0.9335219236209336,
+          "per_class_recall": {
+            "NORMAL": 1.0,
+            "DISK_FULL": 0.8647058823529412,
+            "MACHINE_DOWN": 0.9629629629629629,
+            "NETWORK_DISCONNECTION": 0.8971428571428571
+          },
+          "false_alarm_rate_on_normal": 0.0,
+          "observable_fault_recall": 0.9072978303747534,
+          "unobservable_fault_recall": 0.0,
+          "wrong_answers": 32,
+          "deferred": 15,
+          "unobservable_said_normal": 1.0,
+          "unobservable_n": 93,
+          "macro_recall": 0.9312029256146903
+        },
+        "rules_encoder_abstain_novelty": {
+          "n": 707,
+          "coverage": 0.9787835926449788,
+          "selective_accuracy": 0.953757225433526,
+          "overall_accuracy_defer_counts_wrong": 0.9335219236209336,
+          "per_class_recall": {
+            "NORMAL": 1.0,
+            "DISK_FULL": 0.8647058823529412,
+            "MACHINE_DOWN": 0.9629629629629629,
+            "NETWORK_DISCONNECTION": 0.8971428571428571
+          },
+          "false_alarm_rate_on_normal": 0.0,
+          "observable_fault_recall": 0.9072978303747534,
+          "unobservable_fault_recall": 0.0,
+          "wrong_answers": 32,
+          "deferred": 15,
+          "unobservable_said_normal": 1.0,
+          "unobservable_n": 93,
+          "macro_recall": 0.9312029256146903
+        }
+      },
+      "median_encoder_latency_s": 0.01283,
+      "median_encoder_input_tokens": 277.0
+    },
+    "test_wording": {
+      "encoder_ece": 0.1553609351669495,
+      "designs": {
+        "encoder_only": {
+          "n": 346,
+          "coverage": 1.0,
+          "selective_accuracy": 0.7398843930635838,
+          "overall_accuracy_defer_counts_wrong": 0.7398843930635838,
+          "per_class_recall": {
+            "NORMAL": 1.0,
+            "DISK_FULL": 0.6,
+            "MACHINE_DOWN": 0.8604651162790697,
+            "NETWORK_DISCONNECTION": 0.425
+          },
+          "false_alarm_rate_on_normal": 0.0,
+          "observable_fault_recall": 0.6341463414634146,
+          "unobservable_fault_recall": 0.0,
+          "wrong_answers": 90,
+          "deferred": 0,
+          "unobservable_said_normal": 1.0,
+          "unobservable_n": 54,
+          "macro_recall": 0.7213662790697675
+        },
+        "rules_encoder_abstain": {
+          "n": 346,
+          "coverage": 0.8554913294797688,
+          "selective_accuracy": 0.7905405405405406,
+          "overall_accuracy_defer_counts_wrong": 0.6763005780346821,
+          "per_class_recall": {
+            "NORMAL": 1.0,
+            "DISK_FULL": 0.5625,
+            "MACHINE_DOWN": 0.8488372093023255,
+            "NETWORK_DISCONNECTION": 0.2
+          },
+          "false_alarm_rate_on_normal": 0.0,
+          "observable_fault_recall": 0.5447154471544715,
+          "unobservable_fault_recall": 0.0,
+          "wrong_answers": 62,
+          "deferred": 50,
+          "unobservable_said_normal": 1.0,
+          "unobservable_n": 54,
+          "macro_recall": 0.6528343023255814
+        },
+        "rules_encoder_abstain_novelty": {
+          "n": 346,
+          "coverage": 0.20520231213872833,
+          "selective_accuracy": 1.0,
+          "overall_accuracy_defer_counts_wrong": 0.20520231213872833,
+          "per_class_recall": {
+            "NORMAL": 0.71,
+            "DISK_FULL": 0.0,
+            "MACHINE_DOWN": 0.0,
+            "NETWORK_DISCONNECTION": 0.0
+          },
+          "false_alarm_rate_on_normal": 0.0,
+          "observable_fault_recall": 0.0,
+          "unobservable_fault_recall": 0.0,
+          "wrong_answers": 0,
+          "deferred": 275,
+          "unobservable_said_normal": 1.0,
+          "unobservable_n": 54,
+          "macro_recall": 0.1775
+        }
+      },
+      "median_encoder_latency_s": 0.012645,
+      "median_encoder_input_tokens": 230.0
+    },
+    "test_noisy": {
+      "encoder_ece": 0.0420537733583842,
+      "designs": {
+        "encoder_only": {
+          "n": 354,
+          "coverage": 1.0,
+          "selective_accuracy": 0.9322033898305084,
+          "overall_accuracy_defer_counts_wrong": 0.9322033898305084,
+          "per_class_recall": {
+            "NORMAL": 1.0,
+            "DISK_FULL": 0.8470588235294118,
+            "MACHINE_DOWN": 0.9885057471264368,
+            "NETWORK_DISCONNECTION": 0.8780487804878049
+          },
+          "false_alarm_rate_on_normal": 0.0,
+          "observable_fault_recall": 0.905511811023622,
+          "unobservable_fault_recall": 0.0,
+          "wrong_answers": 24,
+          "deferred": 0,
+          "unobservable_said_normal": 1.0,
+          "unobservable_n": 46,
+          "macro_recall": 0.9284033377859133
+        },
+        "rules_encoder_abstain": {
+          "n": 354,
+          "coverage": 0.9858757062146892,
+          "selective_accuracy": 0.9426934097421203,
+          "overall_accuracy_defer_counts_wrong": 0.9293785310734464,
+          "per_class_recall": {
+            "NORMAL": 1.0,
+            "DISK_FULL": 0.8470588235294118,
+            "MACHINE_DOWN": 0.9770114942528736,
+            "NETWORK_DISCONNECTION": 0.8780487804878049
+          },
+          "false_alarm_rate_on_normal": 0.0,
+          "observable_fault_recall": 0.9015748031496063,
+          "unobservable_fault_recall": 0.0,
+          "wrong_answers": 20,
+          "deferred": 5,
+          "unobservable_said_normal": 1.0,
+          "unobservable_n": 46,
+          "macro_recall": 0.9255297745675226
+        },
+        "rules_encoder_abstain_novelty": {
+          "n": 354,
+          "coverage": 0.9858757062146892,
+          "selective_accuracy": 0.9426934097421203,
+          "overall_accuracy_defer_counts_wrong": 0.9293785310734464,
+          "per_class_recall": {
+            "NORMAL": 1.0,
+            "DISK_FULL": 0.8470588235294118,
+            "MACHINE_DOWN": 0.9770114942528736,
+            "NETWORK_DISCONNECTION": 0.8780487804878049
+          },
+          "false_alarm_rate_on_normal": 0.0,
+          "observable_fault_recall": 0.9015748031496063,
+          "unobservable_fault_recall": 0.0,
+          "wrong_answers": 20,
+          "deferred": 5,
+          "unobservable_said_normal": 1.0,
+          "unobservable_n": 46,
+          "macro_recall": 0.9255297745675226
+        }
+      },
+      "median_encoder_latency_s": 0.01302,
+      "median_encoder_input_tokens": 314.5
+    }
+  }
+}

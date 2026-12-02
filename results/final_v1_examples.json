@@ -1,0 +1,183 @@
+{
+ "test": {
+  "rules": {
+   "id": "test-0346",
+   "gemini_input_tokens": 0,
+   "label": "DISK_FULL",
+   "stage": "rules",
+   "confidence": 1.0,
+   "evidence": [
+    [
+     93,
+     "org.apache.hadoop.fs.FSError: java.io.IOException: No space left on device"
+    ]
+   ]
+  },
+  "encoder": {
+   "id": "test-0095",
+   "gemini_input_tokens": 0,
+   "label": "NORMAL",
+   "stage": "encoder",
+   "confidence": 0.998,
+   "evidence": [
+    [
+     289,
+     "Retry succeeded; task attempt continued"
+    ],
+    [
+     290,
+     "Job job_1445118558843_0028 completed with state SUCCEEDED"
+    ]
+   ]
+  },
+  "unsure": {
+   "id": "test-0587",
+   "gemini_input_tokens": 0,
+   "label": "UNSURE",
+   "stage": "unsure",
+   "confidence": null,
+   "evidence": [],
+   "likely_causes": [
+    "MACHINE_DOWN",
+    "DISK_FULL",
+    "NETWORK_DISCONNECTION"
+   ],
+   "lead_report": "DIAGNOSIS: UNSURE - needs human review   (job test-0587)\nPossible causes, most likely first:\n  1. MACHINE_DOWN           73%  - usually means errors concentrate on one machine\n  2. DISK_FULL              24%  - usually means storage or spill-related warnings appear\n  3. NETWORK_DISCONNECTION  3%  - usually means connection problems involve several machines\nSignals found in the log:\n  - all errors point to one machine (MININT-B449) -> suggests MACHINE_DOWN\n  - job ended SUCCEEDED\nKey lines to read (line number in the full log):\n  line 96: Diagnostics report from attempt_1445166470685_0015_m_000002_2: Container killed by the ApplicationMaster. Exit\n  line 97: java.net.SocketTimeoutException: 60000 millis timeout while waiting for channel to be ready for read. remote=M\nCheck this first (it separates the top two causes):\n  Is MININT-B449 up? If not -> MACHINE_DOWN. If it is up, check its free space (df -h on the YARN local dirs): full -> DISK_FULL.\nIf still unclear, further checks:\n  [MACHINE_DOWN] Is MININT-B449 listed as LOST or UNHEALTHY in the YARN ResourceManager (yarn node -list -all)?\n  [MACHINE_DOWN] Can you reach MININT-B449 at all (ping / ssh)? Check its NodeManager log around 2015-11-09 13:57:01.\n  [DISK_FULL] Check free space on MININT-B449 (df -h on the YARN local dirs, e.g. /hadoop/yarn/local).\n  [DISK_FULL] Look for 'spill' or 'merge' failures and disk-usage warnings in that machine's container logs.\n  [NETWORK_DISCONNECTION] Can the machines involved reach each other (ping / traceroute between MININT-B449 and the other machines in the job)?\n  [NETWORK_DISCONNECTION] Did other jobs using the same machines fail around 2015-11-09 13:57:01? (a network issue hits many jobs)"
+  },
+  "gemini_decides": {
+   "id": "test-0176",
+   "gemini_input_tokens": 452,
+   "label": "NORMAL",
+   "stage": "gemini_decides",
+   "confidence": null,
+   "evidence": [
+    [
+     164,
+     "Retry succeeded; task attempt continued"
+    ],
+    [
+     165,
+     "Job job_1445189090747_0046 completed with state SUCCEEDED"
+    ]
+   ]
+  }
+ },
+ "test_wording": {
+  "phrasebook+classifier": {
+   "id": "test_wording-0340",
+   "gemini_input_tokens": 0,
+   "label": "NETWORK_DISCONNECTION",
+   "stage": "phrasebook+classifier",
+   "confidence": 0.977,
+   "evidence": [
+    [
+     107,
+     "MININT-H330:13562 refused the connection"
+    ],
+    [
+     108,
+     "read from MININT-E272:50010 stalled for 60s; giving up"
+    ]
+   ]
+  },
+  "encoder": {
+   "id": "test_wording-0097",
+   "gemini_input_tokens": 0,
+   "label": "NORMAL",
+   "stage": "encoder",
+   "confidence": 0.998,
+   "evidence": [
+    [
+     139,
+     "Job job_1445133372517_0002 completed with state SUCCEEDED"
+    ]
+   ]
+  },
+  "gemini_decides": {
+   "id": "test_wording-0249",
+   "gemini_input_tokens": 461,
+   "label": "MACHINE_DOWN",
+   "stage": "gemini_decides",
+   "confidence": null,
+   "evidence": [
+    [
+     204,
+     "host MININT-E763 stopped responding to the ResourceManager; marking unhealthy and reclaiming containers"
+    ]
+   ]
+  },
+  "phrasebook+rules": {
+   "id": "test_wording-0258",
+   "gemini_input_tokens": 0,
+   "label": "MACHINE_DOWN",
+   "stage": "phrasebook+rules",
+   "confidence": 1.0,
+   "evidence": [
+    [
+     114,
+     "NodeManager on MININT-E261 declared dead after heartbeat timeout"
+    ],
+    [
+     118,
+     "read from MININT-E261:50010 stalled for 60s; giving up"
+    ]
+   ]
+  },
+  "unsure": {
+   "id": "test_wording-0224",
+   "gemini_input_tokens": 450,
+   "label": "UNSURE",
+   "stage": "unsure",
+   "confidence": null,
+   "evidence": [],
+   "likely_causes": [
+    "MACHINE_DOWN",
+    "DISK_FULL",
+    "NETWORK_DISCONNECTION"
+   ],
+   "lead_report": "DIAGNOSIS: UNSURE - needs human review   (job test_wording-0224)\nPossible causes, most likely first:\n  1. MACHINE_DOWN           80%  - usually means errors concentrate on one machine\n  2. DISK_FULL              14%  - usually means storage or spill-related warnings appear\n  3. NETWORK_DISCONNECTION  5%  - usually means connection problems involve several machines\nSignals found in the log:\n  - all errors point to one machine (MININT-G300) -> suggests MACHINE_DOWN\n  - 1 retries recovered -> some problems fixed themselves\n  - job ended FAILED\n  - 4 warning/error line(s) use wording the system has never seen\nKey lines to read (line number in the full log):\n  line 27: attempt attempt_1445115961177_0024_m_000036_0 terminated by AM (exit 143)\n  line 28: attempt attempt_1445115961177_0024_m_000000_2 made no progress for 600s and was failed\n  line 55: attempt_1445115961177_0024_m_000012_2 transitioned from RUNNING to FAILED on MININT-G300\nCheck this first (it separates the top two causes):\n  Is MININT-G300 up? If not -> MACHINE_DOWN. If it is up, check its free space (df -h on the YARN local dirs): full -> DISK_FULL.\nIf still unclear, further checks:\n  [MACHINE_DOWN] Is MININT-G300 listed as LOST or UNHEALTHY in the YARN ResourceManager (yarn node -list -all)?\n  [MACHINE_DOWN] Can you reach MININT-G300 at all (ping / ssh)? Check its NodeManager log around 2015-11-15 02:37:49.\n  [DISK_FULL] Check free space on MININT-G300 (df -h on the YARN local dirs, e.g. /hadoop/yarn/local).\n  [DISK_FULL] Look for 'spill' or 'merge' failures and disk-usage warnings in that machine's container logs.\n  [NETWORK_DISCONNECTION] Can the machines involved reach each other (ping / traceroute between MININT-G300 and the other machines in the job)?\n  [NETWORK_DISCONNECTION] Did other jobs using the same machines fail around 2015-11-15 02:37:49? (a network issue hits many jobs)"
+  }
+ },
+ "test_noisy": {
+  "encoder": {
+   "id": "test_noisy-0354",
+   "gemini_input_tokens": 0,
+   "label": "NORMAL",
+   "stage": "encoder",
+   "confidence": 0.998,
+   "evidence": [
+    [
+     178,
+     "Job job_1445171447613_0043 completed with state SUCCEEDED"
+    ]
+   ]
+  },
+  "rules": {
+   "id": "test_noisy-0384",
+   "gemini_input_tokens": 0,
+   "label": "NETWORK_DISCONNECTION",
+   "stage": "rules",
+   "confidence": 1.0,
+   "evidence": [
+    [
+     108,
+     "java.net.SocketException: Network is unreachable (connect failed) to MININT-F557"
+    ]
+   ]
+  },
+  "unsure": {
+   "id": "test_noisy-0141",
+   "gemini_input_tokens": 0,
+   "label": "UNSURE",
+   "stage": "unsure",
+   "confidence": null,
+   "evidence": [],
+   "likely_causes": [
+    "MACHINE_DOWN",
+    "DISK_FULL",
+    "NETWORK_DISCONNECTION"
+   ],
+   "lead_report": "DIAGNOSIS: UNSURE - needs human review   (job test_noisy-0141)\nPossible causes, most likely first:\n  1. MACHINE_DOWN           74%  - usually means errors concentrate on one machine\n  2. DISK_FULL              23%  - usually means storage or spill-related warnings appear\n  3. NETWORK_DISCONNECTION  3%  - usually means connection problems involve several machines\nSignals found in the log:\n  - all errors point to one machine (MININT-G653) -> suggests MACHINE_DOWN\n  - 3 retries recovered -> some problems fixed themselves\n  - job ended FAILED\nKey lines to read (line number in the full log):\n  line 227: java.io.IOException: Connection reset by peer (remote MININT-G653)\n  line 228: Task attempt_1445119863672_0005_m_000026_0 failed: Timed out after 600 secs\nCheck this first (it separates the top two causes):\n  Is MININT-G653 up? If not -> MACHINE_DOWN. If it is up, check its free space (df -h on the YARN local dirs): full -> DISK_FULL.\nIf still unclear, further checks:\n  [MACHINE_DOWN] Is MININT-G653 listed as LOST or UNHEALTHY in the YARN ResourceManager (yarn node -list -all)?\n  [MACHINE_DOWN] Can you reach MININT-G653 at all (ping / ssh)? Check its NodeManager log around 2015-10-27 12:34:29.\n  [DISK_FULL] Check free space on MININT-G653 (df -h on the YARN local dirs, e.g. /hadoop/yarn/local).\n  [DISK_FULL] Look for 'spill' or 'merge' failures and disk-usage warnings in that machine's container logs.\n  [NETWORK_DISCONNECTION] Can the machines involved reach each other (ping / traceroute between MININT-G653 and the other machines in the job)?\n  [NETWORK_DISCONNECTION] Did other jobs using the same machines fail around 2015-10-27 12:34:29? (a network issue hits many jobs)"
+  }
+ }
+}

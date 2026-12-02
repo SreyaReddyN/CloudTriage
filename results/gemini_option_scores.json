@@ -1,0 +1,401 @@
+{
+  "model": "gemini-3.8-flash",
+  "splits": {
+    "test": {
+      "designs": {
+        "no_llm": {
+          "n": 707,
+          "coverage": 0.9787835926449788,
+          "selective_accuracy": 0.953757225433526,
+          "overall_accuracy_defer_counts_wrong": 0.9335219236209336,
+          "per_class_recall": {
+            "NORMAL": 1.0,
+            "DISK_FULL": 0.8647058823529412,
+            "MACHINE_DOWN": 0.9629629629629629,
+            "NETWORK_DISCONNECTION": 0.8971428571428571
+          },
+          "false_alarm_rate_on_normal": 0.0,
+          "observable_fault_recall": 0.9072978303747534,
+          "unobservable_fault_recall": 0.0,
+          "wrong_answers": 32,
+          "deferred": 15,
+          "unobservable_said_normal": 1.0,
+          "unobservable_n": 93,
+          "macro_recall": 0.9312029256146903,
+          "gemini_input_tokens_per_100_jobs": 0.0
+        },
+        "A_gemini_decides": {
+          "n": 707,
+          "coverage": 0.9858557284299858,
+          "selective_accuracy": 0.9497847919655668,
+          "overall_accuracy_defer_counts_wrong": 0.9363507779349364,
+          "per_class_recall": {
+            "NORMAL": 1.0,
+            "DISK_FULL": 0.8647058823529412,
+            "MACHINE_DOWN": 0.9691358024691358,
+            "NETWORK_DISCONNECTION": 0.9028571428571428
+          },
+          "false_alarm_rate_on_normal": 0.0,
+          "observable_fault_recall": 0.9112426035502958,
+          "unobservable_fault_recall": 0.0,
+          "wrong_answers": 35,
+          "deferred": 10,
+          "unobservable_said_normal": 1.0,
+          "unobservable_n": 93,
+          "macro_recall": 0.934174706919805,
+          "gemini_input_tokens_per_100_jobs": 322.5
+        },
+        "A_with_agreement_check": {
+          "n": 707,
+          "coverage": 0.9816124469589816,
+          "selective_accuracy": 0.952449567723343,
+          "overall_accuracy_defer_counts_wrong": 0.9349363507779349,
+          "per_class_recall": {
+            "NORMAL": 1.0,
+            "DISK_FULL": 0.8647058823529412,
+            "MACHINE_DOWN": 0.9691358024691358,
+            "NETWORK_DISCONNECTION": 0.8971428571428571
+          },
+          "false_alarm_rate_on_normal": 0.0,
+          "observable_fault_recall": 0.9092702169625246,
+          "unobservable_fault_recall": 0.0,
+          "wrong_answers": 33,
+          "deferred": 13,
+          "unobservable_said_normal": 1.0,
+          "unobservable_n": 93,
+          "macro_recall": 0.9327461354912335,
+          "gemini_input_tokens_per_100_jobs": 322.5
+        },
+        "B_rephrase_then_classifier": {
+          "n": 707,
+          "coverage": 0.9787835926449788,
+          "selective_accuracy": 0.953757225433526,
+          "overall_accuracy_defer_counts_wrong": 0.9335219236209336,
+          "per_class_recall": {
+            "NORMAL": 1.0,
+            "DISK_FULL": 0.8647058823529412,
+            "MACHINE_DOWN": 0.9629629629629629,
+            "NETWORK_DISCONNECTION": 0.8971428571428571
+          },
+          "false_alarm_rate_on_normal": 0.0,
+          "observable_fault_recall": 0.9072978303747534,
+          "unobservable_fault_recall": 0.0,
+          "wrong_answers": 32,
+          "deferred": 15,
+          "unobservable_said_normal": 1.0,
+          "unobservable_n": 93,
+          "macro_recall": 0.9312029256146903,
+          "gemini_input_tokens_per_100_jobs": 0.0
+        },
+        "B_then_A_with_agreement": {
+          "n": 707,
+          "coverage": 0.9816124469589816,
+          "selective_accuracy": 0.952449567723343,
+          "overall_accuracy_defer_counts_wrong": 0.9349363507779349,
+          "per_class_recall": {
+            "NORMAL": 1.0,
+            "DISK_FULL": 0.8647058823529412,
+            "MACHINE_DOWN": 0.9691358024691358,
+            "NETWORK_DISCONNECTION": 0.8971428571428571
+          },
+          "false_alarm_rate_on_normal": 0.0,
+          "observable_fault_recall": 0.9092702169625246,
+          "unobservable_fault_recall": 0.0,
+          "wrong_answers": 33,
+          "deferred": 13,
+          "unobservable_said_normal": 1.0,
+          "unobservable_n": 93,
+          "macro_recall": 0.9327461354912335,
+          "gemini_input_tokens_per_100_jobs": 322.5
+        },
+        "B_rephrase_then_encoder": {
+          "n": 707,
+          "coverage": 0.9787835926449788,
+          "selective_accuracy": 0.953757225433526,
+          "overall_accuracy_defer_counts_wrong": 0.9335219236209336,
+          "per_class_recall": {
+            "NORMAL": 1.0,
+            "DISK_FULL": 0.8647058823529412,
+            "MACHINE_DOWN": 0.9629629629629629,
+            "NETWORK_DISCONNECTION": 0.8971428571428571
+          },
+          "false_alarm_rate_on_normal": 0.0,
+          "observable_fault_recall": 0.9072978303747534,
+          "unobservable_fault_recall": 0.0,
+          "wrong_answers": 32,
+          "deferred": 15,
+          "unobservable_said_normal": 1.0,
+          "unobservable_n": 93,
+          "macro_recall": 0.9312029256146903,
+          "gemini_input_tokens_per_100_jobs": 0.0
+        }
+      },
+      "rephrase_lines": {}
+    },
+    "test_wording": {
+      "designs": {
+        "no_llm": {
+          "n": 346,
+          "coverage": 0.20520231213872833,
+          "selective_accuracy": 1.0,
+          "overall_accuracy_defer_counts_wrong": 0.20520231213872833,
+          "per_class_recall": {
+            "NORMAL": 0.71,
+            "DISK_FULL": 0.0,
+            "MACHINE_DOWN": 0.0,
+            "NETWORK_DISCONNECTION": 0.0
+          },
+          "false_alarm_rate_on_normal": 0.0,
+          "observable_fault_recall": 0.0,
+          "unobservable_fault_recall": 0.0,
+          "wrong_answers": 0,
+          "deferred": 275,
+          "unobservable_said_normal": 1.0,
+          "unobservable_n": 54,
+          "macro_recall": 0.1775,
+          "gemini_input_tokens_per_100_jobs": 0.0
+        },
+        "A_gemini_decides": {
+          "n": 346,
+          "coverage": 0.9913294797687862,
+          "selective_accuracy": 0.8192419825072886,
+          "overall_accuracy_defer_counts_wrong": 0.8121387283236994,
+          "per_class_recall": {
+            "NORMAL": 1.0,
+            "DISK_FULL": 0.8,
+            "MACHINE_DOWN": 0.6976744186046512,
+            "NETWORK_DISCONNECTION": 0.7125
+          },
+          "false_alarm_rate_on_normal": 0.0,
+          "observable_fault_recall": 0.7357723577235772,
+          "unobservable_fault_recall": 0.0,
+          "wrong_answers": 62,
+          "deferred": 3,
+          "unobservable_said_normal": 1.0,
+          "unobservable_n": 54,
+          "macro_recall": 0.8025436046511628,
+          "gemini_input_tokens_per_100_jobs": 30059.249999999996
+        },
+        "A_with_agreement_check": {
+          "n": 346,
+          "coverage": 0.8236994219653179,
+          "selective_accuracy": 0.9122807017543859,
+          "overall_accuracy_defer_counts_wrong": 0.7514450867052023,
+          "per_class_recall": {
+            "NORMAL": 1.0,
+            "DISK_FULL": 0.7125,
+            "MACHINE_DOWN": 0.6976744186046512,
+            "NETWORK_DISCONNECTION": 0.5375
+          },
+          "false_alarm_rate_on_normal": 0.0,
+          "observable_fault_recall": 0.6504065040650406,
+          "unobservable_fault_recall": 0.0,
+          "wrong_answers": 25,
+          "deferred": 61,
+          "unobservable_said_normal": 1.0,
+          "unobservable_n": 54,
+          "macro_recall": 0.7369186046511628,
+          "gemini_input_tokens_per_100_jobs": 30059.249999999996
+        },
+        "B_rephrase_then_classifier": {
+          "n": 346,
+          "coverage": 0.7572254335260116,
+          "selective_accuracy": 0.9809160305343512,
+          "overall_accuracy_defer_counts_wrong": 0.7427745664739884,
+          "per_class_recall": {
+            "NORMAL": 0.98,
+            "DISK_FULL": 0.4125,
+            "MACHINE_DOWN": 0.6976744186046512,
+            "NETWORK_DISCONNECTION": 0.825
+          },
+          "false_alarm_rate_on_normal": 0.0,
+          "observable_fault_recall": 0.6463414634146342,
+          "unobservable_fault_recall": 0.0,
+          "wrong_answers": 5,
+          "deferred": 84,
+          "unobservable_said_normal": 1.0,
+          "unobservable_n": 54,
+          "macro_recall": 0.7287936046511627,
+          "gemini_input_tokens_per_100_jobs": 66541.75
+        },
+        "B_then_A_with_agreement": {
+          "n": 346,
+          "coverage": 0.9479768786127167,
+          "selective_accuracy": 0.9603658536585366,
+          "overall_accuracy_defer_counts_wrong": 0.9104046242774566,
+          "per_class_recall": {
+            "NORMAL": 1.0,
+            "DISK_FULL": 0.8,
+            "MACHINE_DOWN": 0.872093023255814,
+            "NETWORK_DISCONNECTION": 0.95
+          },
+          "false_alarm_rate_on_normal": 0.0,
+          "observable_fault_recall": 0.8739837398373984,
+          "unobservable_fault_recall": 0.0,
+          "wrong_answers": 13,
+          "deferred": 18,
+          "unobservable_said_normal": 1.0,
+          "unobservable_n": 54,
+          "macro_recall": 0.9055232558139534,
+          "gemini_input_tokens_per_100_jobs": 96601.0
+        },
+        "B_rephrase_then_encoder": {
+          "n": 346,
+          "coverage": 0.7832369942196532,
+          "selective_accuracy": 0.9261992619926199,
+          "overall_accuracy_defer_counts_wrong": 0.7254335260115607,
+          "per_class_recall": {
+            "NORMAL": 0.98,
+            "DISK_FULL": 0.4,
+            "MACHINE_DOWN": 0.7790697674418605,
+            "NETWORK_DISCONNECTION": 0.675
+          },
+          "false_alarm_rate_on_normal": 0.0,
+          "observable_fault_recall": 0.6219512195121951,
+          "unobservable_fault_recall": 0.0,
+          "wrong_answers": 20,
+          "deferred": 75,
+          "unobservable_said_normal": 1.0,
+          "unobservable_n": 54,
+          "macro_recall": 0.7085174418604652,
+          "gemini_input_tokens_per_100_jobs": 66541.75
+        }
+      },
+      "rephrase_lines": {
+        "lines_total": 1041,
+        "lines_mapped": 920
+      }
+    },
+    "test_noisy": {
+      "designs": {
+        "no_llm": {
+          "n": 354,
+          "coverage": 0.9858757062146892,
+          "selective_accuracy": 0.9426934097421203,
+          "overall_accuracy_defer_counts_wrong": 0.9293785310734464,
+          "per_class_recall": {
+            "NORMAL": 1.0,
+            "DISK_FULL": 0.8470588235294118,
+            "MACHINE_DOWN": 0.9770114942528736,
+            "NETWORK_DISCONNECTION": 0.8780487804878049
+          },
+          "false_alarm_rate_on_normal": 0.0,
+          "observable_fault_recall": 0.9015748031496063,
+          "unobservable_fault_recall": 0.0,
+          "wrong_answers": 20,
+          "deferred": 5,
+          "unobservable_said_normal": 1.0,
+          "unobservable_n": 46,
+          "macro_recall": 0.9255297745675226,
+          "gemini_input_tokens_per_100_jobs": 0.0
+        },
+        "A_gemini_decides": {
+          "n": 354,
+          "coverage": 0.9858757062146892,
+          "selective_accuracy": 0.9426934097421203,
+          "overall_accuracy_defer_counts_wrong": 0.9293785310734464,
+          "per_class_recall": {
+            "NORMAL": 1.0,
+            "DISK_FULL": 0.8470588235294118,
+            "MACHINE_DOWN": 0.9770114942528736,
+            "NETWORK_DISCONNECTION": 0.8780487804878049
+          },
+          "false_alarm_rate_on_normal": 0.0,
+          "observable_fault_recall": 0.9015748031496063,
+          "unobservable_fault_recall": 0.0,
+          "wrong_answers": 20,
+          "deferred": 5,
+          "unobservable_said_normal": 1.0,
+          "unobservable_n": 46,
+          "macro_recall": 0.9255297745675226,
+          "gemini_input_tokens_per_100_jobs": 0.0
+        },
+        "A_with_agreement_check": {
+          "n": 354,
+          "coverage": 0.9858757062146892,
+          "selective_accuracy": 0.9426934097421203,
+          "overall_accuracy_defer_counts_wrong": 0.9293785310734464,
+          "per_class_recall": {
+            "NORMAL": 1.0,
+            "DISK_FULL": 0.8470588235294118,
+            "MACHINE_DOWN": 0.9770114942528736,
+            "NETWORK_DISCONNECTION": 0.8780487804878049
+          },
+          "false_alarm_rate_on_normal": 0.0,
+          "observable_fault_recall": 0.9015748031496063,
+          "unobservable_fault_recall": 0.0,
+          "wrong_answers": 20,
+          "deferred": 5,
+          "unobservable_said_normal": 1.0,
+          "unobservable_n": 46,
+          "macro_recall": 0.9255297745675226,
+          "gemini_input_tokens_per_100_jobs": 0.0
+        },
+        "B_rephrase_then_classifier": {
+          "n": 354,
+          "coverage": 0.9858757062146892,
+          "selective_accuracy": 0.9426934097421203,
+          "overall_accuracy_defer_counts_wrong": 0.9293785310734464,
+          "per_class_recall": {
+            "NORMAL": 1.0,
+            "DISK_FULL": 0.8470588235294118,
+            "MACHINE_DOWN": 0.9770114942528736,
+            "NETWORK_DISCONNECTION": 0.8780487804878049
+          },
+          "false_alarm_rate_on_normal": 0.0,
+          "observable_fault_recall": 0.9015748031496063,
+          "unobservable_fault_recall": 0.0,
+          "wrong_answers": 20,
+          "deferred": 5,
+          "unobservable_said_normal": 1.0,
+          "unobservable_n": 46,
+          "macro_recall": 0.9255297745675226,
+          "gemini_input_tokens_per_100_jobs": 0.0
+        },
+        "B_then_A_with_agreement": {
+          "n": 354,
+          "coverage": 0.9858757062146892,
+          "selective_accuracy": 0.9426934097421203,
+          "overall_accuracy_defer_counts_wrong": 0.9293785310734464,
+          "per_class_recall": {
+            "NORMAL": 1.0,
+            "DISK_FULL": 0.8470588235294118,
+            "MACHINE_DOWN": 0.9770114942528736,
+            "NETWORK_DISCONNECTION": 0.8780487804878049
+          },
+          "false_alarm_rate_on_normal": 0.0,
+          "observable_fault_recall": 0.9015748031496063,
+          "unobservable_fault_recall": 0.0,
+          "wrong_answers": 20,
+          "deferred": 5,
+          "unobservable_said_normal": 1.0,
+          "unobservable_n": 46,
+          "macro_recall": 0.9255297745675226,
+          "gemini_input_tokens_per_100_jobs": 0.0
+        },
+        "B_rephrase_then_encoder": {
+          "n": 354,
+          "coverage": 0.9858757062146892,
+          "selective_accuracy": 0.9426934097421203,
+          "overall_accuracy_defer_counts_wrong": 0.9293785310734464,
+          "per_class_recall": {
+            "NORMAL": 1.0,
+            "DISK_FULL": 0.8470588235294118,
+            "MACHINE_DOWN": 0.9770114942528736,
+            "NETWORK_DISCONNECTION": 0.8780487804878049
+          },
+          "false_alarm_rate_on_normal": 0.0,
+          "observable_fault_recall": 0.9015748031496063,
+          "unobservable_fault_recall": 0.0,
+          "wrong_answers": 20,
+          "deferred": 5,
+          "unobservable_said_normal": 1.0,
+          "unobservable_n": 46,
+          "macro_recall": 0.9255297745675226,
+          "gemini_input_tokens_per_100_jobs": 0.0
+        }
+      },
+      "rephrase_lines": {}
+    }
+  }
+}

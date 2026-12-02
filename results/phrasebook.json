@@ -1,0 +1,33 @@
+{
+ "phrasebook": {
+  "MININT-F193:13562 refused the connection": "java.net.ConnectException: Connection refused to {HOST}:13562",
+  "peer MININT-B271 closed the stream unexpectedly": "java.io.IOException: Connection reset by peer (remote {HOST})",
+  "read from MININT-E237:50010 stalled for 60s; giving up": "java.net.SocketTimeoutException: 60000 millis timeout while waiting for channel to be ready for read. remote={HOST}:50010",
+  "attempt attempt_1445179008852_0013_m_000029_2 terminated by AM (exit 143)": "Diagnostics report from {ID}: Container killed by the ApplicationMaster. Exit code 143",
+  "attempt attempt_1445150583208_0035_m_000040_1 made no progress for 600s and was failed": "Task {ID} failed: Timed out after 600 secs",
+  "shuffle copy of attempt_1445144758768_0022_m_000015_2 output from MININT-E881 failed; will report": "Failed to fetch map output for {ID} from {HOST}:13562; reporting fetch failure",
+  "write failed: ENOSPC (device has no free blocks) while spilling attempt_1445114118397_0045_m_000012_0": null,
+  "NodeManager on MININT-B216 declared dead after heartbeat timeout": "Node {HOST}:45454 lost: no heartbeat received for 600000 ms",
+  "local storage exhausted on MININT-B243; all configured local dirs are full": "org.apache.hadoop.util.DiskChecker$DiskErrorException: Could not find any valid local directory for output/{ID}/file.out",
+  "final merge for attempt_1445177019402_0037_m_000004_1 aborted: spill to local disk did not complete": "Error while doing final merge for {ID}: java.io.IOException: Spill failed",
+  "routing failure between MININT-A849 and MININT-C232; packets dropped": null,
+  "host MININT-H287 stopped responding to the ResourceManager; marking unhealthy and reclaiming containers": null,
+  "connect to MININT-A162:13562 failed: host is unreachable from MININT-B164": "java.net.NoRouteToHostException: No route to host from {HOST} to {HOST}:13562"
+ },
+ "reviewed": {
+  "MININT-F193:13562 refused the connection": "java.net.ConnectException: Connection refused to {HOST}:13562",
+  "peer MININT-B271 closed the stream unexpectedly": "java.io.IOException: Connection reset by peer (remote {HOST})",
+  "read from MININT-E237:50010 stalled for 60s; giving up": "java.net.SocketTimeoutException: 60000 millis timeout while waiting for channel to be ready for read. remote={HOST}:50010",
+  "attempt attempt_1445179008852_0013_m_000029_2 terminated by AM (exit 143)": "Diagnostics report from {ID}: Container killed by the ApplicationMaster. Exit code 143",
+  "attempt attempt_1445150583208_0035_m_000040_1 made no progress for 600s and was failed": "Task {ID} failed: Timed out after 600 secs",
+  "shuffle copy of attempt_1445144758768_0022_m_000015_2 output from MININT-E881 failed; will report": "Failed to fetch map output for {ID} from {HOST}:13562; reporting fetch failure",
+  "write failed: ENOSPC (device has no free blocks) while spilling attempt_1445114118397_0045_m_000012_0": "java.io.IOException: No space left on device",
+  "NodeManager on MININT-B216 declared dead after heartbeat timeout": "Node {HOST}:45454 lost: no heartbeat received for 600000 ms",
+  "local storage exhausted on MININT-B243; all configured local dirs are full": "org.apache.hadoop.util.DiskChecker$DiskErrorException: Could not find any valid local directory for output/{ID}/file.out",
+  "final merge for attempt_1445177019402_0037_m_000004_1 aborted: spill to local disk did not complete": "Error while doing final merge for {ID}: java.io.IOException: Spill failed",
+  "routing failure between MININT-A849 and MININT-C232; packets dropped": "java.net.NoRouteToHostException: No route to host from {HOST} to {HOST}:13562",
+  "host MININT-H287 stopped responding to the ResourceManager; marking unhealthy and reclaiming containers": "Node {HOST}:45454 lost: no heartbeat received for 600000 ms",
+  "connect to MININT-A162:13562 failed: host is unreachable from MININT-B164": "java.net.NoRouteToHostException: No route to host from {HOST} to {HOST}:13562"
+ },
+ "one_request_tokens": 1218
+}
